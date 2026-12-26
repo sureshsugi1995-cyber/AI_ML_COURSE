@@ -49,7 +49,7 @@
 # Example : Shipping Cost Calculator
 
 order_total = float(input("Enter order total: "))
-member = input("Are you a member? (yes/no): ").lower()
+member = input("Are you a member? (yes/no): ").strip().lower()
 
 # Add your if / elif / else logic here
 
