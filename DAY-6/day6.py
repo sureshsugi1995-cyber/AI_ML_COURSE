@@ -54,10 +54,10 @@
 #    print(x) 
 
 # example 3
-# for x in range(2, 6):
-#    if x == 4:
-#       continue
-#    print(x)  
+for x in range(2, 6):
+   if x == 4:
+      continue
+   print(x)  
 #--------------------------------------------------------------
 # example 4
 #Increment the sequence with 3 (default is 1):
@@ -115,10 +115,9 @@
 # Create a list called fruits with: "apple", "banana", "cherry"
 # Write a for loop that prints each item in fruits
 # Use break to stop the loop when the item is "banana"
-fruits = ["apple", "banana", "cherry"]
+# fruits = ["apple", "banana", "cherry"]
 
-for x in fruits:
-   print(x)
-   if x == "banana":
-      break
-   
+# for x in fruits:
+#    print(x)
+#    if x == "banana":
+#       break
